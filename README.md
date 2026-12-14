@@ -92,6 +92,13 @@ flowchart LR
 - **Times that stay put.** Bookings are stored on the restaurant's clock, so 5 pm stays 5 pm across daylight saving.
 - **Updates that don't interrupt service.** New versions download in the background and normally wait until staff choose to update.
 
+## Code samples
+
+Two small pieces of the app, with their tests. They're lightly edited to stand alone.
+
+- **[Upload queue](sample-code/offline-sync/uploadBatch.ts)** ([tests](sample-code/offline-sync/uploadBatch.test.ts)): merges repeated changes to the same booking into one upload, and decides whether a failed upload is sent again, kept or dropped.
+- **[Floor plan geometry](sample-code/floor-plan/layout.ts)** ([tests](sample-code/floor-plan/layout.test.ts)): places tables, zooms the plan, works out which tables sit side by side, and warns before double-booking one.
+
 ## About
 
 Designed and built by [Jack Schultz](https://github.com/jack-schultz).
